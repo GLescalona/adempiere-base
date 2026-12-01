@@ -926,18 +926,31 @@ public class ReportStarter implements ProcessCall, ClientProcess
     private void addProcessInfoParameters(Map<String, Object> params, ProcessInfoParameter[] infoPara) {
     	if (infoPara != null) {
 			for (ProcessInfoParameter para : infoPara) {
+				Object value = toJasperNumber(para.getParameter());
+				Object valueTo = toJasperNumber(para.getParameter_To());
 				//	Add Standard Name
-				params.put(para.getParameterName(), para.getParameter());
-				//	
-				if (para.getParameter_To() != null) {
-	                params.put(para.getParameterName()+"1", para.getParameter());
-	                params.put(para.getParameterName()+"2", para.getParameter_To());
+				params.put(para.getParameterName(), value);
+				//
+				if (valueTo != null) {
+	                params.put(para.getParameterName()+"1", value);
+	                params.put(para.getParameterName()+"2", valueTo);
 	                //	Add Standard Name
-	                params.put(para.getParameterName() + "_To", para.getParameter_To());
+	                params.put(para.getParameterName() + "_To", valueTo);
 				}
 			}
     	}
 	}
+
+    /**
+     * Integer/Long values (e.g. IDs sent by gRPC) are converted to BigDecimal,
+     * the same type used when the parameter is loaded from AD_PInstance_Para
+     */
+    static Object toJasperNumber(Object value) {
+        if (value instanceof Integer || value instanceof Long) {
+            return BigDecimal.valueOf(((Number) value).longValue());
+        }
+        return value;
+    }
 
     /**
      * @author rlemeill
