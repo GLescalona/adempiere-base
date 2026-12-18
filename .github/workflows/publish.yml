@@ -10,8 +10,10 @@ on:
     types:
       - published
   # Publishes x.y.z-SNAPSHOT when a pull request is merged (push) into release/x.y.z
+  # Publishes develop-SNAPSHOT when a pull request is merged (push) into develop
   push:
     branches:
+      - develop
       - release/**
 
 # A workflow run is made up of one or more jobs that can run sequentially or in parallel
@@ -61,6 +63,8 @@ jobs:
         run: |
           if [[ "${{ github.event_name }}" == "release" ]]; then
             echo "value=${{ github.event.release.tag_name }}" >> $GITHUB_OUTPUT
+          elif [[ "${GITHUB_REF_NAME}" == "develop" ]]; then
+            echo "value=develop-SNAPSHOT" >> $GITHUB_OUTPUT
           else
             echo "value=${GITHUB_REF_NAME#release/}-SNAPSHOT" >> $GITHUB_OUTPUT
           fi
