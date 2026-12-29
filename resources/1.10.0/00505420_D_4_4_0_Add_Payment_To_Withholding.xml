@@ -2,26 +2,11 @@
 <Migrations>
   <Migration EntityType="D" Name="Add_Payment_To_Withholding" ReleaseNo="4.4.0" SeqNo="505420">
     <Comments>Add Payment reference to Withholding</Comments>
-    <Step SeqNo="10" StepType="AD">
-      <PO AD_Table_ID="882" Action="I" Record_ID="50322" Table="AD_EntityType">
-        <Data AD_Column_ID="15599" Column="Updated">2026-12-28 20:49:30.274</Data>
-        <Data AD_Column_ID="15596" Column="IsActive">true</Data>
-        <Data AD_Column_ID="15592" Column="EntityType">BO0027</Data>
-        <Data AD_Column_ID="15595" Column="AD_EntityType_ID">50322</Data>
-        <Data AD_Column_ID="15593" Column="AD_Client_ID">0</Data>
-        <Data AD_Column_ID="15594" Column="AD_Org_ID">0</Data>
-        <Data AD_Column_ID="15597" Column="Created">2026-12-28 20:49:30.274</Data>
-        <Data AD_Column_ID="15600" Column="UpdatedBy">100</Data>
-        <Data AD_Column_ID="15602" Column="Description">Relation between withholding documents and payments</Data>
-        <Data AD_Column_ID="15604" Column="Version" isNewNull="true"/>
-        <Data AD_Column_ID="15605" Column="ModelPackage" isNewNull="true"/>
-        <Data AD_Column_ID="15606" Column="Classpath" isNewNull="true"/>
-        <Data AD_Column_ID="15603" Column="Help">Groups the dictionary changes that relate withholdings (WH_Withholding) with the payment or receipt (C_Payment) that generates them. Candidate to be moved to the core.</Data>
-        <Data AD_Column_ID="15598" Column="CreatedBy">100</Data>
-        <Data AD_Column_ID="15601" Column="Name">BO0027</Data>
-        <Data AD_Column_ID="84318" Column="UUID">db985397-1c45-4736-9961-c50275a182e3</Data>
-        <Data AD_Column_ID="15607" Column="Processing" isNewNull="true"/>
-      </PO>
+    <Step DBType="Postgres" Parse="N" SeqNo="10" StepType="SQL">
+      <SQLStatement>ALTER TABLE WH_Withholding ADD COLUMN IF NOT EXISTS C_Payment_ID NUMERIC(10,0);
+ALTER TABLE C_BankAccount ADD COLUMN IF NOT EXISTS SPLPE_IsDetractionAccount CHAR(1) DEFAULT 'N' NOT NULL CHECK (SPLPE_IsDetractionAccount IN ('Y','N'));</SQLStatement>
+      <RollbackStatement>ALTER TABLE C_BankAccount DROP COLUMN IF EXISTS SPLPE_IsDetractionAccount;
+ALTER TABLE WH_Withholding DROP COLUMN IF EXISTS C_Payment_ID;</RollbackStatement>
     </Step>
     <Step SeqNo="20" StepType="AD">
       <PO AD_Table_ID="101" Action="I" Record_ID="212719" Table="AD_Column">
@@ -60,7 +45,7 @@
         <Data AD_Column_ID="68024" Column="IsRange">false</Data>
         <Data AD_Column_ID="62199" Column="IsAllowCopy">false</Data>
         <Data AD_Column_ID="127" Column="SeqNo" isNewNull="true"/>
-        <Data AD_Column_ID="6482" Column="EntityType">BO0027</Data>
+        <Data AD_Column_ID="6482" Column="EntityType">D</Data>
         <Data AD_Column_ID="359" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="360" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="59702" Column="AD_Chart_ID" isNewNull="true"/>
@@ -128,7 +113,7 @@
         <Data AD_Column_ID="384" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="383" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="167" Column="AD_Field_ID">203644</Data>
-        <Data AD_Column_ID="7714" Column="EntityType">BO0027</Data>
+        <Data AD_Column_ID="7714" Column="EntityType">D</Data>
         <Data AD_Column_ID="582" Column="UpdatedBy">100</Data>
         <Data AD_Column_ID="580" Column="CreatedBy">100</Data>
         <Data AD_Column_ID="181" Column="SeqNo">315</Data>
