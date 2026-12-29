@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <Migrations>
   <Migration EntityType="D" Name="AI Run Limits" ReleaseNo="4.4.0" SeqNo="505400">
+    <Step SeqNo="5" StepType="AD">
+      <PO AD_Table_ID="882" Action="I" Record_ID="2000092" Table="AD_EntityType">
+        <Data AD_Column_ID="15592" Column="EntityType">AI5</Data>
+        <Data AD_Column_ID="15593" Column="AD_Client_ID">0</Data>
+        <Data AD_Column_ID="15594" Column="AD_Org_ID">0</Data>
+        <Data AD_Column_ID="15595" Column="AD_EntityType_ID">2000092</Data>
+        <Data AD_Column_ID="15596" Column="IsActive">true</Data>
+        <Data AD_Column_ID="15597" Column="Created">2026-12-29 12:00:00.000</Data>
+        <Data AD_Column_ID="15598" Column="CreatedBy">100</Data>
+        <Data AD_Column_ID="15599" Column="Updated">2026-12-29 12:00:00.000</Data>
+        <Data AD_Column_ID="15600" Column="UpdatedBy">100</Data>
+        <Data AD_Column_ID="15601" Column="Name">AI5: Agentic Software Run Limits and Attachment Text</Data>
+        <Data AD_Column_ID="15602" Column="Description">Dictionary of the Limits per Run and the Text of the Attached Files of the Agentic Software of Sabana</Data>
+        <Data AD_Column_ID="15603" Column="Help">Groups the Columns, Elements and Fields of the Limits per Run (Platform Prompt and Scenario) and of the Text Kept for Attached Files</Data>
+        <Data AD_Column_ID="15605" Column="ModelPackage">com.sabana.agent.entities</Data>
+        <Data AD_Column_ID="84318" Column="UUID">9b0e5c1a-4d2f-5a77-9c3e-2f8a1d6b7e50</Data>
+      </PO>
+    </Step>
     <Step SeqNo="10" StepType="AD">
       <PO AD_Table_ID="276" Action="I" Record_ID="200860" Table="AD_Element">
         <Data AD_Column_ID="2604" Column="Description">Maximum Tokens a Run May Consume</Data>
@@ -19,7 +37,7 @@
         <Data AD_Column_ID="2594" Column="AD_Element_ID">200860</Data>
         <Data AD_Column_ID="2596" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="2595" Column="AD_Client_ID">0</Data>
-        <Data AD_Column_ID="6484" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="6484" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="84316" Column="UUID">74d438da-23f5-557a-8a56-4c7429e309b8</Data>
         <Data AD_Column_ID="2599" Column="CreatedBy">1001681</Data>
         <Data AD_Column_ID="58590" Column="AD_Reference_Value_ID" isNewNull="true"/>
@@ -68,7 +86,7 @@
         <Data AD_Column_ID="2594" Column="AD_Element_ID">200861</Data>
         <Data AD_Column_ID="2596" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="2595" Column="AD_Client_ID">0</Data>
-        <Data AD_Column_ID="6484" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="6484" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="84316" Column="UUID">7b4f4b26-9df8-57c5-83d3-8f239b005685</Data>
         <Data AD_Column_ID="2599" Column="CreatedBy">1001681</Data>
         <Data AD_Column_ID="58590" Column="AD_Reference_Value_ID" isNewNull="true"/>
@@ -117,7 +135,7 @@
         <Data AD_Column_ID="2594" Column="AD_Element_ID">200862</Data>
         <Data AD_Column_ID="2596" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="2595" Column="AD_Client_ID">0</Data>
-        <Data AD_Column_ID="6484" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="6484" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="84316" Column="UUID">017806d7-b9b3-5f76-a4fc-e02aab3374ac</Data>
         <Data AD_Column_ID="2599" Column="CreatedBy">1001681</Data>
         <Data AD_Column_ID="58590" Column="AD_Reference_Value_ID" isNewNull="true"/>
@@ -166,7 +184,7 @@
         <Data AD_Column_ID="2594" Column="AD_Element_ID">200863</Data>
         <Data AD_Column_ID="2596" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="2595" Column="AD_Client_ID">0</Data>
-        <Data AD_Column_ID="6484" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="6484" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="84316" Column="UUID">2cf2acdc-c707-557a-9358-40f3b4c321b3</Data>
         <Data AD_Column_ID="2599" Column="CreatedBy">1001681</Data>
         <Data AD_Column_ID="58590" Column="AD_Reference_Value_ID" isNewNull="true"/>
@@ -215,7 +233,7 @@
         <Data AD_Column_ID="2594" Column="AD_Element_ID">200864</Data>
         <Data AD_Column_ID="2596" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="2595" Column="AD_Client_ID">0</Data>
-        <Data AD_Column_ID="6484" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="6484" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="84316" Column="UUID">539f0a78-f954-5c09-b044-51e7e1f12815</Data>
         <Data AD_Column_ID="2599" Column="CreatedBy">1001681</Data>
         <Data AD_Column_ID="58590" Column="AD_Reference_Value_ID" isNewNull="true"/>
@@ -284,7 +302,7 @@
         <Data AD_Column_ID="62199" Column="IsAllowCopy">true</Data>
         <Data AD_Column_ID="127" Column="SeqNo">0</Data>
         <Data AD_Column_ID="109" Column="AD_Column_ID">212781</Data>
-        <Data AD_Column_ID="6482" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="6482" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="359" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="360" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="59702" Column="AD_Chart_ID" isNewNull="true"/>
@@ -351,7 +369,7 @@
         <Data AD_Column_ID="384" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="383" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="167" Column="AD_Field_ID">203654</Data>
-        <Data AD_Column_ID="7714" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="7714" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="54357" Column="AD_Val_Rule_ID" isNewNull="true"/>
         <Data AD_Column_ID="84320" Column="UUID">7d4259f9-bcb6-58dd-b92c-42160f2520fe</Data>
         <Data AD_Column_ID="582" Column="UpdatedBy">1001681</Data>
@@ -423,7 +441,7 @@
         <Data AD_Column_ID="62199" Column="IsAllowCopy">true</Data>
         <Data AD_Column_ID="127" Column="SeqNo">0</Data>
         <Data AD_Column_ID="109" Column="AD_Column_ID">212782</Data>
-        <Data AD_Column_ID="6482" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="6482" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="359" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="360" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="59702" Column="AD_Chart_ID" isNewNull="true"/>
@@ -490,7 +508,7 @@
         <Data AD_Column_ID="384" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="383" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="167" Column="AD_Field_ID">203655</Data>
-        <Data AD_Column_ID="7714" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="7714" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="54357" Column="AD_Val_Rule_ID" isNewNull="true"/>
         <Data AD_Column_ID="84320" Column="UUID">c5876a78-9ff4-5bbe-a20a-b81a7b811c0a</Data>
         <Data AD_Column_ID="582" Column="UpdatedBy">1001681</Data>
@@ -562,7 +580,7 @@
         <Data AD_Column_ID="62199" Column="IsAllowCopy">true</Data>
         <Data AD_Column_ID="127" Column="SeqNo">0</Data>
         <Data AD_Column_ID="109" Column="AD_Column_ID">212783</Data>
-        <Data AD_Column_ID="6482" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="6482" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="359" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="360" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="59702" Column="AD_Chart_ID" isNewNull="true"/>
@@ -629,7 +647,7 @@
         <Data AD_Column_ID="384" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="383" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="167" Column="AD_Field_ID">203656</Data>
-        <Data AD_Column_ID="7714" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="7714" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="54357" Column="AD_Val_Rule_ID" isNewNull="true"/>
         <Data AD_Column_ID="84320" Column="UUID">79f7667d-c079-5055-aa27-edaa7907c678</Data>
         <Data AD_Column_ID="582" Column="UpdatedBy">1001681</Data>
@@ -701,7 +719,7 @@
         <Data AD_Column_ID="62199" Column="IsAllowCopy">true</Data>
         <Data AD_Column_ID="127" Column="SeqNo">0</Data>
         <Data AD_Column_ID="109" Column="AD_Column_ID">212784</Data>
-        <Data AD_Column_ID="6482" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="6482" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="359" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="360" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="59702" Column="AD_Chart_ID" isNewNull="true"/>
@@ -768,7 +786,7 @@
         <Data AD_Column_ID="384" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="383" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="167" Column="AD_Field_ID">203657</Data>
-        <Data AD_Column_ID="7714" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="7714" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="54357" Column="AD_Val_Rule_ID" isNewNull="true"/>
         <Data AD_Column_ID="84320" Column="UUID">31263466-91da-546b-a92d-04457fe395da</Data>
         <Data AD_Column_ID="582" Column="UpdatedBy">1001681</Data>
@@ -840,7 +858,7 @@
         <Data AD_Column_ID="62199" Column="IsAllowCopy">true</Data>
         <Data AD_Column_ID="127" Column="SeqNo">0</Data>
         <Data AD_Column_ID="109" Column="AD_Column_ID">212785</Data>
-        <Data AD_Column_ID="6482" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="6482" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="359" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="360" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="59702" Column="AD_Chart_ID" isNewNull="true"/>
@@ -907,7 +925,7 @@
         <Data AD_Column_ID="384" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="383" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="167" Column="AD_Field_ID">203658</Data>
-        <Data AD_Column_ID="7714" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="7714" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="54357" Column="AD_Val_Rule_ID" isNewNull="true"/>
         <Data AD_Column_ID="84320" Column="UUID">18a12b6d-8ed3-5834-be59-d08118a14811</Data>
         <Data AD_Column_ID="582" Column="UpdatedBy">1001681</Data>
@@ -979,7 +997,7 @@
         <Data AD_Column_ID="62199" Column="IsAllowCopy">true</Data>
         <Data AD_Column_ID="127" Column="SeqNo">0</Data>
         <Data AD_Column_ID="109" Column="AD_Column_ID">212786</Data>
-        <Data AD_Column_ID="6482" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="6482" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="359" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="360" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="59702" Column="AD_Chart_ID" isNewNull="true"/>
@@ -1046,7 +1064,7 @@
         <Data AD_Column_ID="384" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="383" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="167" Column="AD_Field_ID">203659</Data>
-        <Data AD_Column_ID="7714" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="7714" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="54357" Column="AD_Val_Rule_ID" isNewNull="true"/>
         <Data AD_Column_ID="84320" Column="UUID">6945a018-dfc7-5246-8d4a-b12786e9a0a2</Data>
         <Data AD_Column_ID="582" Column="UpdatedBy">1001681</Data>
@@ -1118,7 +1136,7 @@
         <Data AD_Column_ID="62199" Column="IsAllowCopy">true</Data>
         <Data AD_Column_ID="127" Column="SeqNo">0</Data>
         <Data AD_Column_ID="109" Column="AD_Column_ID">212787</Data>
-        <Data AD_Column_ID="6482" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="6482" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="359" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="360" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="59702" Column="AD_Chart_ID" isNewNull="true"/>
@@ -1185,7 +1203,7 @@
         <Data AD_Column_ID="384" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="383" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="167" Column="AD_Field_ID">203660</Data>
-        <Data AD_Column_ID="7714" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="7714" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="54357" Column="AD_Val_Rule_ID" isNewNull="true"/>
         <Data AD_Column_ID="84320" Column="UUID">4551a4f6-fb3d-5b62-9a0e-8295caee8ef0</Data>
         <Data AD_Column_ID="582" Column="UpdatedBy">1001681</Data>
@@ -1257,7 +1275,7 @@
         <Data AD_Column_ID="62199" Column="IsAllowCopy">true</Data>
         <Data AD_Column_ID="127" Column="SeqNo">0</Data>
         <Data AD_Column_ID="109" Column="AD_Column_ID">212788</Data>
-        <Data AD_Column_ID="6482" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="6482" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="359" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="360" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="59702" Column="AD_Chart_ID" isNewNull="true"/>
@@ -1324,7 +1342,7 @@
         <Data AD_Column_ID="384" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="383" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="167" Column="AD_Field_ID">203661</Data>
-        <Data AD_Column_ID="7714" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="7714" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="54357" Column="AD_Val_Rule_ID" isNewNull="true"/>
         <Data AD_Column_ID="84320" Column="UUID">2b79b91e-e8cf-5cb9-bfbf-4b623e4baf33</Data>
         <Data AD_Column_ID="582" Column="UpdatedBy">1001681</Data>
@@ -1396,7 +1414,7 @@
         <Data AD_Column_ID="62199" Column="IsAllowCopy">true</Data>
         <Data AD_Column_ID="127" Column="SeqNo">0</Data>
         <Data AD_Column_ID="109" Column="AD_Column_ID">212789</Data>
-        <Data AD_Column_ID="6482" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="6482" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="359" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="360" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="59702" Column="AD_Chart_ID" isNewNull="true"/>
@@ -1463,7 +1481,7 @@
         <Data AD_Column_ID="384" Column="AD_Org_ID">0</Data>
         <Data AD_Column_ID="383" Column="AD_Client_ID">0</Data>
         <Data AD_Column_ID="167" Column="AD_Field_ID">203662</Data>
-        <Data AD_Column_ID="7714" Column="EntityType">AI</Data>
+        <Data AD_Column_ID="7714" Column="EntityType">AI5</Data>
         <Data AD_Column_ID="54357" Column="AD_Val_Rule_ID" isNewNull="true"/>
         <Data AD_Column_ID="84320" Column="UUID">d85101ec-448b-54fb-9a0b-027782fd291b</Data>
         <Data AD_Column_ID="582" Column="UpdatedBy">1001681</Data>
